@@ -1,0 +1,21 @@
+{
+  "name": "assignment1",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@anvia/anthropic": "^0.3.14",
+    "@anvia/core": "^0.12.3",
+    "@anvia/openai": "^0.3.16",
+    "@inquirer/prompts": "^8.5.2",
+    "@tavily/core": "^0.7.6",
+    "openai": "^6.45.0",
+    "zod": "^4.4.3"
+  }
+}
